@@ -1,0 +1,130 @@
+.fsWrap {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.35);
+}
+
+.fsStage {
+  width: 100%;
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.fsImg {
+  /* ✅ ORIGINAL RATIO ALWAYS */
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+  animation: fsIn .28s ease;
+}
+
+@keyframes fsIn {
+  from { opacity: 0; transform: translateY(6px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.fsBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: rgba(233,238,252,0.92);
+  font-size: 28px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform .15s ease, border-color .2s ease, box-shadow .2s ease, opacity .2s ease;
+  opacity: 0.9;
+  user-select: none;
+}
+
+.fsBtn:hover {
+  transform: translateY(-50%) scale(1.03);
+  border-color: rgba(79,209,255,0.35);
+  box-shadow: 0 0 0 3px rgba(79,209,255,0.10);
+  opacity: 1;
+}
+
+.fsPrev { left: 12px; }
+.fsNext { right: 12px; }
+
+.fsBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  background: rgba(10,12,18,0.45);
+  backdrop-filter: blur(10px);
+}
+
+.fsDots {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.fsDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(233,238,252,0.22);
+}
+
+.fsDot.on {
+  background: rgba(79,209,255,0.9);
+  box-shadow: 0 0 12px rgba(79,209,255,0.55);
+}
+
+.fsDotMore {
+  font-size: 12px;
+  color: rgba(233,238,252,0.7);
+  margin-left: 6px;
+}
+
+.fsMeta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.fsCount {
+  color: rgba(233,238,252,0.70);
+  font-size: 12px;
+}
+
+.fsFull {
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: rgba(233,238,252,0.85);
+  cursor: pointer;
+  transition: transform .15s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.fsFull:hover {
+  transform: translateY(-1px);
+  border-color: rgba(79,209,255,0.35);
+  box-shadow: 0 0 0 3px rgba(79,209,255,0.10);
+}
+
+.fsEmpty {
+  padding: 18px;
+  border-radius: 16px;
+  text-align: center;
+}

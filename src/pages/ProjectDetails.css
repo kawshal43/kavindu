@@ -1,0 +1,58 @@
+.details { padding: 36px 0 40px; }
+.pd { padding: 18px; }
+
+.pdTop { margin-bottom: 14px; }
+.pdTitle { margin: 10px 0 8px; font-size: clamp(28px, 3.2vw, 44px); }
+
+.sectionTitle { margin: 0 0 8px; }
+
+.contentBox { margin-top: 12px; }
+
+.videoFrame {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.35);
+}
+
+.videoFrame iframe {
+  width: 100%;
+  height: min(55vw, 520px);
+  border: 0;
+  display: block;
+}
+
+.hint {
+  margin-top: 10px;
+  color: rgba(233,238,252,0.62);
+  font-size: 13px;
+}
+
+.inner {
+  padding: 16px;
+  border-radius: 16px;
+  margin-top: 14px;
+}
+
+.detailsText {
+  margin: 10px 0 0;
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: rgba(233,238,252,0.75);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+.pdTags {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pdNav {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
